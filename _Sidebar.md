@@ -11,3 +11,6 @@
 * [Assembly evaluation](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Assembly-evaluation)
 * [Annotation](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Annotation)
 * [Differential Expression](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Differential-Expression)
+
+**Logs**
+* [Daily log](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Log)
