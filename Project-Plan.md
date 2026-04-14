@@ -103,6 +103,8 @@ BUSCO
 
 ## Scaffold assembly with HiC data
 
+# Time management plan
+
 # Project Organization
 
 # Bibliography
