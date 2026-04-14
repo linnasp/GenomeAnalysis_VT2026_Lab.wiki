@@ -4,7 +4,7 @@
 
 ## Heat stress responses in mosses ‐ Project lab in Genome Analysis 1MB462 67615 VT2026
 
-This project will follow, and partly recreate, the paper "Chromosome-level genome assembly of _Niphotrichum japonicum_ provides new insights into heat stress responses in mosses" (Zhou _et al._ 2023). _Niphotrichum japonicum_ is a moss that can thrive in extreme conditions, thereby making it a good model when studing gene expression during heat stress. The article also conducts a whole genome assembly of the moss. This project will use sequencing data from chromosome 3. 
+This project will follow, and partly recreate, the paper "Chromosome-level genome assembly of _Niphotrichum japonicum_ provides new insights into heat stress responses in mosses" (Zhou _et al._ 2023). _Niphotrichum japonicum_ is a moss that can thrive in extreme conditions, thereby making it a good model when studing gene expression during heat stress. This project will use sequencing data from chromosome 3. 
 
 ## Bibliography
 
