@@ -152,7 +152,8 @@ Data will follow the ISO 8601 standard format, and dates will be written as YYYY
 
 Generative AI was used in order to create te following structure of sorting the data.
 ├── data/
-
+│   ├── meta_data/
+│   ├── raw_data/
 ├── results/
 │   ├── 01_preprocessing/   # FastQC reports and Trimmomatic files
 │   ├── 02_assembly/        # Flye output (draft assembly)
