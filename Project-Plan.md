@@ -35,7 +35,7 @@ The differential expression analysis will use transcriptomic data obtained from 
 The first step is preprocessing of the reads, including trimming and conducting quality control. Quality control will be done before and after trimming, using the software FastQC. Trimming will be done using Trimmomatic.
 
 FastQC
-* Analyses data
+* Quality control 
 * Input: Raw Illumina sequencing reads (FASTQ files)
 * Output: Quality report
 * Running time: ~ 10 min
@@ -57,7 +57,7 @@ Flye
 * Running time: ~ 48 hr
 
 BWA
-* Short read mapping
+* Short-read mapping
 * Input: Illumina short-reads + FASTA file of genome assembly from Flye
 * Output: Sequence Alignment Map (.sam file)
 
@@ -140,23 +140,23 @@ If there is time, scaffold assembly with Hi-C data will be done.
 
 The estimated times are based on the times from the individual softwares with some added buffer time. 
 
-| Date       | Analysis        | Software     | Estimated time | Deadline   | Status     |
-|------------|-----------------|--------------|----------------|------------|------------|
-| 2026-04-15 | Preprocessing   | FastQC       | 20 min         |            |            |
-| 2026-04-15 | Preprocessing   | Trimmomatic  | 2 h            |            |            |
-| 2026-04-15 | Preprocessing   | FastQC       | 20 min         |            |            |
-| 2026-04-15 | DNA assembly | Flye       | 54 h           | 2026-04-16         |        |
-| 2026-04-18 | DNA assembly | BWA        | ~ 1–2 h        |2026-04-16          |        |
-| 2026-04-18 | DNA assembly | SAMtools   | ~ 30 min    |2026-04-16       |        |
-| 2026-04-18 | DNA assembly | Pilon      | 30 h           | 2026-04-16      |        |
-| 2026-04-19 | Assembly evaluation | Quast          | 20 min     |            |        |
-| 2026-04-19 | Assembly evaluation | BUSCO          | 1 h      |            |        |
-| 2026-04-20 | Annotation   | RepeatMasker   | 48 h         |2026-04-28 |        |
-| 2026-04-22 | Annotation | BRAKER3        | 48 h         |2026-04-28 |        |
-| 2026-04-24 | Annotation | eggNOGmapper   | 24 h         |2026-04-28 |        |
-| 2026-04-26 | Differential Expression | STAR       | 1 h  |2026-05-11  |        |
-| 2026-04-27 | Differential Expression | featureCounts | 12 h       |2026-05-11 |        |
-| 2026-04-28 | Differential Expression | DESeq2     | 1 h  |  2026-05-11 |        |
+| Date       | Analysis                | Step / Description                | Software       | Estimated time | Deadline   | Status |
+|------------|------------------------|----------------------------------|----------------|----------------|------------|--------|
+| 2026-04-15 | Preprocessing          | Quality control                  | FastQC         | 20 min         |            |        |
+| 2026-04-15 | Preprocessing          | Read trimming                    | Trimmomatic    | 2 h            |            |        |
+| 2026-04-15 | Preprocessing          | Quality control                  | FastQC         | 20 min         |            |        |
+| 2026-04-15 | DNA assembly           | Assemble long-reads              | Flye           | 54 h           | 2026-04-16 |        |
+| 2026-04-18 | DNA assembly           | Map short-reads                  | BWA            | 2 h        | 2026-04-16 |        |
+| 2026-04-18 | DNA assembly           | Convert SAM to BAM               | SAMtools       | 1 h       | 2026-04-16 |        |
+| 2026-04-18 | DNA assembly           | Genome polishing                 | Pilon          | 30 h           | 2026-04-16 |        |
+| 2026-04-21 | Assembly evaluation    | Assembly quality assessment      | Quast          | 20 min         | 2026-04-21 |        |
+| 2026-04-21 | Assembly evaluation    | Evalutation          | BUSCO          | 1 h            | 2026-04-21 |        |
+| 2026-04-21 | Annotation             | Repeat masking                   | RepeatMasker   | 48 h           | 2026-04-28 |        |
+| 2026-04-24 | Annotation             | Gene prediction                  | BRAKER3        | 48 h           | 2026-04-28 |        |
+| 2026-04-26 | Annotation             | Functional annotation            | eggNOGmapper   | 24 h           | 2026-04-28 |        |
+| 2026-05-13 | Differential Expression| RNA-seq mapping                  | STAR           | 1 h            | 2026-05-19 |        |
+| 2026-05-13 | Differential Expression| Read counting                    | featureCounts  | 12 h           | 2026-05-19 |        |
+| 2026-05-13 | Differential Expression| Differential expression analysis | DESeq2         | 1 h            | 2026-05-19 |        |
 
 # Project Organization
 
