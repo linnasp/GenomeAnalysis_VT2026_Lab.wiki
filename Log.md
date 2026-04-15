@@ -1,1 +1,3 @@
-Here I will write down my logs!
+20250416
+* Written and sent slerm for quality control with FastQC with the raw Illumina reads
+* Written and sent slerm for trimming with Trimmomatic with the raw Illumina reads
