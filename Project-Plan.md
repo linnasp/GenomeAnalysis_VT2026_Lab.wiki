@@ -148,11 +148,23 @@ If there is time, scaffold assembly with Hi-C data will be done.
 
 # Project Organization
 
-Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. 
+Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. It can be found after logging in to UPPMAX at the following link: /crex/proj/uppmax2026-1-61/Genome_Analysis/2_Zhou_2023/reads/. Large files will be stored on UPPMAX. 
 
-AI was used in order to create te following structure of sorting the data as seen below.
+Generative AI was used in order to create te following structure of sorting the data.
+├── data/
 
+├── results/
+│   ├── 01_preprocessing/   # FastQC reports and Trimmomatic files
+│   ├── 02_assembly/        # Flye output (draft assembly)
+│   ├── 03_polishing/       # BWA index, BAM files, and Pilon output
+│   ├── 04_evaluation/      # Quast reports and BUSCO results
+│   ├── 05_masking/         # RepeatMasker output (.masked FASTA)
+│   ├── 06_annotation/      # BRAKER3 (GFF3/GTF) and eggNOG results
+│   └── 07_rnaseq/          # STAR mapping, counts, and DESeq2 plots
+├── code/                   # Your bash or R scripts for each step
+└── logs/                   # Log files from tools like Flye and Pilon
 
+README.md file will be describing pipeline. A README-file will also be present in each subfolder as well. 
 
 # Bibliography
 
