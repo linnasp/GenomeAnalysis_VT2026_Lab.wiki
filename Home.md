@@ -6,6 +6,8 @@
 
 This project will follow, and partly recreate, the paper "Chromosome-level genome assembly of _Niphotrichum japonicum_ provides new insights into heat stress responses in mosses" (Zhou _et al._ 2023). _Niphotrichum japonicum_ is a bryophyte (moss) that can thrive in extreme conditions, thereby making it a good model when studing gene expression during heat stress. This project will use sequencing data from chromosome 3. 
 
+In the bar to the right, the project plan can be found.
+
 ## Bibliography
 
 Zhou X, Peng T, Zeng Y, Cai Y, Zuo Q, Zhang L, Dong S and Liu Y (2023) Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses. Front. Plant Sci. 14:1271357. doi: 10.3389/fpls.2023.1271357
