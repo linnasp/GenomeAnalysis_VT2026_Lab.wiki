@@ -140,7 +140,7 @@ If there is time, scaffold assembly with Hi-C data will be done.
 
 The estimated times are based on the times from the individual softwares with some added buffer time. 
 
-| Date       | Analysis                | Step / Description                | Software       | Estimated time | Deadline   | Status |
+| Date       | Analysis                |Description                | Software       | Estimated time | Deadline   | Status |
 |------------|------------------------|----------------------------------|----------------|----------------|------------|--------|
 | 2026-04-15 | Preprocessing          | Quality control                  | FastQC         | 20 min         |            |        |
 | 2026-04-15 | Preprocessing          | Read trimming                    | Trimmomatic    | 2 h            |            |        |
