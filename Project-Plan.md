@@ -132,6 +132,12 @@ Deseq2
 * Output: Information for biologial analysis
 * Running time: ~ few minutes
 
+### Pipeline (graphic representation)
+
+Below is a graphic representation of the pipeline above.
+
+<img width="588" height="508" alt="DNA assembly" src="https://github.com/user-attachments/assets/ed832dba-a7d8-406c-a412-0df35d730692" />
+
 # Extra analysis
 
 If there is time, scaffold assembly with Hi-C data will be done. 
