@@ -58,7 +58,7 @@ Flye
 
 BWA
 * Short-read mapping
-* Input: Illumina short-reads + FASTA file of genome assembly from Flye
+* Input: Illumina short-reads from Trimmomatic + FASTA file of genome assembly from Flye
 * Output: Sequence Alignment Map (.sam file)
 
 SAMtools 
