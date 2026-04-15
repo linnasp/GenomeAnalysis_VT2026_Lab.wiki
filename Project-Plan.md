@@ -86,7 +86,7 @@ BUSCO
 * Evaluate genome assembly
 * Input: Polished genome assembly (Pilon output [FASTA file]) + Full genome of _N. japonicum_ (FASTQ file)
 * Output: "Quantitative assessment of the completeness in terms of expected gene content of the genome assembly" (BUSCO, n.d)
-* Running time: ~
+* Running time: ~ 30 min
 
 ### Annotation
 
@@ -138,10 +138,25 @@ If there is time, scaffold assembly with Hi-C data will be done.
 
 # Time management plan
 
+The estimated times are based on the times from the individual softwares with some added buffer time. 
+
 | Date       | Analysis        | Software     | Estimated time | Deadline   | Status     |
 |------------|-----------------|--------------|----------------|------------|------------|
-| 2026-04-15 | Preprocessing   | FastQC       | 2 h            | 2026-04-16 | Done       |
-| 2026-04-16 | Trimming        | Trimmomatic  | 3 h            | 2026-04-17 | Ongoing    |
+| 2026-04-15 | Preprocessing   | FastQC       | 20 min         |            |            |
+| 2026-04-15 | Preprocessing   | Trimmomatic  | 2 h            |            |            |
+| 2026-04-15 | Preprocessing   | FastQC       | 20 min         |            |            |
+| 2026-04-15 | DNA assembly | Flye       | 54 h           | 2026-04-16         |        |
+| 2026-04-18 | DNA assembly | BWA        | ~ 1–2 h        |2026-04-16          |        |
+| 2026-04-18 | DNA assembly | SAMtools   | ~ 30 min    |2026-04-16       |        |
+| 2026-04-18 | DNA assembly | Pilon      | 30 h           | 2026-04-16      |        |
+| 2026-04-19 | Assembly evaluation | Quast          | 20 min     |            |        |
+| 2026-04-19 | Assembly evaluation | BUSCO          | 1 h      |            |        |
+| 2026-04-20 | Annotation   | RepeatMasker   | 48 h         |2026-04-28 |        |
+| 2026-04-22 | Annotation | BRAKER3        | 48 h         |2026-04-28 |        |
+| 2026-04-24 | Annotation | eggNOGmapper   | 24 h         |2026-04-28 |        |
+| 2026-04-26 | Differential Expression | STAR       | 1 h  |2026-05-11  |        |
+| 2026-04-27 | Differential Expression | featureCounts | 12 h       |2026-05-11 |        |
+| 2026-04-28 | Differential Expression | DESeq2     | 1 h  |  2026-05-11 |        |
 
 # Project Organization
 
