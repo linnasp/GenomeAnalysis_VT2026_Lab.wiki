@@ -150,6 +150,9 @@ If there is time, scaffold assembly with Hi-C data will be done.
 
 Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. 
 
+AI was used in order to create te following structure of sorting the data as seen below.
+
+
 
 # Bibliography
 
