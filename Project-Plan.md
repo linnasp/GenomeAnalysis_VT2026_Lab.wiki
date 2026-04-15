@@ -158,6 +158,8 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-05-13 || Read counting                    | featureCounts  | 12 h           | 2026-05-19 |
 | 2026-05-13 || Differential expression analysis | DESeq2         | 1 h            | 2026-05-19 |
 
+Final presentations will be held 2025-05-22. Therefore, the week between 2026-05-13 and 2025-05-22 will be used to create and practise for this. DNA assembly and Annotation require more time than other steps and it is therefore crucial that I can start those in time. 
+
 # Project Organization
 
 Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. The data can be found after logging in to UPPMAX at the following link: /crex/proj/uppmax2026-1-61/Genome_Analysis/2_Zhou_2023/reads/. Large files will be stored on UPPMAX. GitHub will be used for documentation and verison control.
