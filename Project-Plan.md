@@ -198,6 +198,27 @@ The project will f
 │   │   ├── 02_featureCounts/
 │   │   ├── 03_DESeq2/
 ├── code/
+│   ├── 01_preprocessing/
+│   │   ├── 01_FastQC/
+│   │   ├── 02_Trimmomatic/
+│   │   ├── 03_FastQC_post_trim/
+│   ├── 02_assembly/
+│   │   ├── 01_Flye/
+│   │   ├── 02_BWA/
+│   │   ├── 03_SAMtools/
+│   │   ├── 04_Pilon/
+│   ├── 03_evaluation/
+│   │   ├── 01_Quast/
+│   │   ├── 02_BUSCO/
+│   ├── 04_masking/
+│   │   ├── 01_RepeatMasker/
+│   ├── 05_annotation/
+│   │   ├── 01_BRAKER3/
+│   │   ├── 02_eggNOGmapper/
+│   ├── 06_DEA/
+│   │   ├── 01_STAR/
+│   │   ├── 02_featureCounts/
+│   │   ├── 03_DESeq2/
 └── logs/
 ```              
 
