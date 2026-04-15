@@ -13,7 +13,7 @@ The data set includes:
 * Transcriptomic data
 * Whole genome
 
-The genomic data will be used in this project and consists of sequencing reads from chromosome 3 generated using different sequencing technologies.
+The genomic data consists of sequencing reads generated using different sequencing technologies.
 
 * Long-reads (Nanopore):
   + Clean and require no preprocessing
@@ -26,13 +26,13 @@ The genomic data will be used in this project and consists of sequencing reads f
   + FASTQ format
   + Paired-end sequencing data where R1 and R2 correspond to forward and reverse reads
 
-The differential expression analysis will use transcriptomic data obtained from RNA sequencing at different times during varying levels of heat stress.
+The differential expression analysis will use transcriptomic data which has been obtained from RNA sequencing at different times, during varying levels of heat stress.
 
 # Pipeline
 
 ### Preprocessing
 
-The first step is preprocessing of the reads, including trimming and conducting quality control. Quality control will be done before and after trimming, using the software FastQC. Trimming will be done using Trimmomatic.
+The first step is preprocessing of the reads, including trimming and quality control. Quality control will be done before and after trimming, using the software FastQC. Trimming will be done using Trimmomatic.
 
 FastQC
 * Quality control 
@@ -48,7 +48,7 @@ Trimmomatic
 
 ### DNA assembly
 
-The DNA assembly will then be preformed using Nanopore long-reads an dpolished with Illumina short-reads. The long-reads are assembled using the software Flye, and is then polished with the help of Pilon. In order to use the short-reads for polising, they are first mapped to the assembled long-reads using BWA.
+The DNA assembly will then be preformed using Nanopore long-reads and then polished with Illumina short-reads. The long-reads are assembled using the software Flye, and is then polished with the help of Pilon. In order to use the short-reads for polishing, they are first mapped to the assembled long-reads using BWA.
 
 Flye
 * Assembler
@@ -74,7 +74,7 @@ Pilon
 
 ## Assembly evaluation
 
-The assembly is then evaluatied using Quast and BUSCO. 
+The assembly is then evaluated using Quast and BUSCO. 
 
 Quast
 * Evaluate genome assembly using assembly statistics
@@ -110,7 +110,7 @@ eggNOGmapper
 * Output: Annotation files
 * Running time: ~ 18 h
 
-### Differential Expression
+### Differential Expression Analysis
 
 The RNA-seq analysis will be conducted first by mapping the sequences using STAR, followed by counting reads mapping to genomic features using featureCounts. Then, Deseq2 will be used to conduct the differential expression analysis.
 
@@ -160,26 +160,44 @@ The estimated times are based on the times from the individual softwares with so
 
 # Project Organization
 
-Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. It can be found after logging in to UPPMAX at the following link: /crex/proj/uppmax2026-1-61/Genome_Analysis/2_Zhou_2023/reads/. Large files will be stored on UPPMAX. 
+Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. The data can be found after logging in to UPPMAX at the following link: /crex/proj/uppmax2026-1-61/Genome_Analysis/2_Zhou_2023/reads/. Large files will be stored on UPPMAX. GitHub will be used for documentation and verison control.
 
-Generative AI was used in order to create te following structure of sorting the data.
+The project will f
 ```
 ├── data/
 │   ├── meta_data/
 │   ├── raw_data/
 ├── results/
 │   ├── 01_preprocessing/
+│   │   ├── 01_FastQC/
+│   │   ├── 02_Trimmomatic/
+│   │   ├── 03_FastQC_post_trim/
 │   ├── 02_assembly/
-│   ├── 03_polishing/
-│   ├── 04_evaluation/
-│   ├── 05_masking/
-│   ├── 06_annotation/
-│   └── 07_rnaseq/
+│   │   ├── 01_Flye/
+│   │   ├── 02_BWA/
+│   │   ├── 03_SAMtools/
+│   │   ├── 04_Pilon/
+│   ├── 03_evaluation/
+│   │   ├── 01_Quast/
+│   │   ├── 02_BUSCO/
+│   ├── 04_masking/
+│   │   ├── 01_RepeatMasker/
+│   ├── 05_annotation/
+│   │   ├── 01_BRAKER3/
+│   │   ├── 02_eggNOGmapper/
+│   ├── 06_DEA/
+│   │   ├── 01_STAR/
+│   │   ├── 02_featureCounts/
+│   │   ├── 03_DESeq2/
 ├── code/
 └── logs/
 ```              
 
 README.md file will be describing pipeline. A README-file will also be present in each subfolder as well. 
+
+# AI statement
+
+Generative AI was used in order to create the structure of sorting the data as well as for understanding the different inputs and outputs from softwares used in Differential Expression Analysis.
 
 # Bibliography
 
