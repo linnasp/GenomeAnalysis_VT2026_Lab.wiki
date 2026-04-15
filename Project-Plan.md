@@ -61,14 +61,14 @@ BWA
 * Input: Illumina short-reads + FASTA file of genome assembly from Flye
 * Output: Sequence Alignment Map (.sam file)
 
-Samtools 
+SAMtools 
 * Convert SAM-file to BAM-file
 * Input: .sam file from BWA
 * Output: .bam file
 
 Pilon
 * Genome polishing and error correction
-* Input: FASTA file of genome assembly from Flye + BAM-file from Samtools
+* Input: FASTA file of genome assembly from Flye + BAM-file from SAMtools
 * Output: FASTA file containing the improved representation of the genome (pilon.fasta)
 * Running time: ~ 24 h
 
@@ -88,24 +88,68 @@ BUSCO
 * Output: "Quantitative assessment of the completeness in terms of expected gene content of the genome assembly" (BUSCO, n.d)
 * Running time: ~
 
+### Annotation
+
+Using the assembled genome, the different genetic elements are annoted using BRAKER3. BRAKER3 requires softmasking first. Afterwards, eggNOGmapper is used for functional annotation.
+
+RepeatMasker
+* Softmasking for annotation
+* Input: FASTA file containing the improved representation of the genome (pilon.fasta)
+* Output: Softmasked FASTA file
+* Running time: ~ 32 h
+
+BRAKER3
+* Gene prediction and structural annotation
+* Input: Softmasked FASTA file (output of RepeatMasker)
+* Output: Map of annotation files 
+* Running time: ~ 32 h
+
+eggNOGmapper 
+* Functional annotation of predicted genes
+* Input: Predicted protein sequences (BRAKER3 output)
+* Output: Annotation files
+* Running time: ~ 18 h
+
+### Differential Expression
+
+The RNA-seq analysis will be conducted first by mapping the sequences using STAR, followed by counting reads mapping to genomic features using featureCounts. Then, Deseq2 will be used to conduct the differential expression analysis.
+
+STAR
+* Mapping
+* Input: Trimmed RNA-seq reads (FASTQ files) + Polished genome assembly (Pilon output [FASTA file])
+* Output: BAM file
+* Running time: ~ 30 min
+
+featureCounts
+* Quantification of gene expression
+* Input: BAM file (STAR output) + Gene annotation file (output from BRAKER3 or eggNOGmapper)
+* Output: Count table conting the number of reads mapped
+* Running time: ~ 12 h
+
+Deseq2
+* Differential expression analysis (R package)
+* Input: Counts table (output from featureCounts)
+* Output: Information for biologial analysis
+* Running time: ~ few minutes
+
+# Extra analysis
+
+If there is time, scaffold assembly with Hi-C data will be done. 
+
+
 *
 * Input:
 * Output: 
 * Running time: ~
 
-### Annotation
-
-
-
-### Differential Expression
-
-# Extra analysis
-
-## Scaffold assembly with HiC data
-
 # Time management plan
 
+
+
 # Project Organization
+
+Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. 
+
 
 # Bibliography
 
