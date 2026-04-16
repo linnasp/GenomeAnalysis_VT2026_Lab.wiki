@@ -100,7 +100,7 @@ RepeatMasker
 
 BRAKER3
 * Gene prediction and structural annotation
-* Input: Softmasked FASTA file (output of RepeatMasker) or files of RNA
+* Input: Softmasked FASTA file (output of RepeatMasker) + RNA-information (output from STAR)
 * Output: Map of annotation files 
 * Running time: ~ 32 h
 
@@ -117,7 +117,7 @@ The RNA-seq analysis will be conducted first by mapping the sequences using STAR
 STAR
 * Mapping
 * Input: Trimmed RNA-seq reads (FASTQ files) + Polished genome assembly (Pilon output [FASTA file])
-* Output: BAM file
+* Output: BAM file (mapping and aligment information)
 * Running time: ~ 30 min
 
 featureCounts
@@ -136,7 +136,7 @@ Deseq2
 
 Below is a graphic representation of the pipeline above.
 
-<img width="588" height="508" alt="DNA assembly" src="https://github.com/user-attachments/assets/ed832dba-a7d8-406c-a412-0df35d730692" />
+<img width="588" height="508" alt="DNA assembly (1)" src="https://github.com/user-attachments/assets/7eea0ae4-0bf8-4feb-8e2d-c58a3612498f" />
 
 # Extra analysis
 
