@@ -100,7 +100,7 @@ RepeatMasker
 
 BRAKER3
 * Gene prediction and structural annotation
-* Input: Softmasked FASTA file (output of RepeatMasker)
+* Input: Softmasked FASTA file (output of RepeatMasker) or files of RNA
 * Output: Map of annotation files 
 * Running time: ~ 32 h
 
@@ -140,7 +140,7 @@ Below is a graphic representation of the pipeline above.
 
 # Extra analysis
 
-If there is time, scaffold assembly with Hi-C data will be done. 
+If there is time, an assembly and annotate the chloroplast genome will be conducted. 
 
 # Time management plan
 
@@ -170,7 +170,7 @@ Final presentations will be held 2025-05-22. Therefore, the weeks between 2026-0
 
 Data will follow the ISO 8601 standard format, and dates will be written as YYYY-MM-DD. The data can be found after logging in to UPPMAX at the following link: /crex/proj/uppmax2026-1-61/Genome_Analysis/2_Zhou_2023/reads/. Large files will be stored on UPPMAX. GitHub will be used for documentation and verison control.
 
-The project will f
+The project will follow the following structure. 
 ```
 ├── data/
 │   ├── meta_data/
