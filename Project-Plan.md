@@ -140,7 +140,11 @@ Below is a graphic representation of the pipeline above.
 
 # Extra analysis
 
-If there is time, an assembly and annotate the chloroplast genome will be conducted. 
+If there is time, an assembly and annotation of the chloroplast genome will be conducted using software GetOrganelle.
+
+GetOrganelle
+* Input: Illumina pair-end sequences (FASTQ files)
+* Output: Chloroplasts assembly (FASTA files) + Organelle related assembly graph
 
 # Time management plan
 
@@ -164,7 +168,9 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-05-04 || Read counting                    | featureCounts  | 12 h           | 2026-05-19 |
 | 2026-05-05 || Differential expression analysis | DESeq2         | 1 h            | 2026-05-19 |
 
-Final presentations will be held 2025-05-22. Therefore, the weeks between 2026-05-05 and 2025-05-22 will be used to create and practise for this and eventually doing extra analysis. DNA assembly and Annotation require more time than other steps and it is therefore crucial that I can start those in time. 
+Final presentations will be held 2025-05-22. Therefore, the weeks between 2026-05-05 and 2025-05-22 will be used to create and practise for this and eventually doing extra analysis. 
+
+DNA assembly and Annotation require more time than other steps and it is therefore crucial that I can start those in time. 
 
 # Project Organization
 
