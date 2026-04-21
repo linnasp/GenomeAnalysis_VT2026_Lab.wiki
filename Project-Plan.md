@@ -96,7 +96,7 @@ RepeatMasker
 * Softmasking for annotation
 * Input: FASTA file containing the improved representation of the genome (pilon.fasta)
 * Output: Softmasked FASTA file
-* Running time: ~ 32 h
+* Running time: ~ 8 h
 
 BRAKER3
 * Gene prediction and structural annotation
@@ -162,7 +162,7 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-04-18 |           | Genome polishing                 | Pilon          | 30 h           | 2026-04-16 |
 | 2026-04-21 | Assembly evaluation    | Assembly quality assessment      | Quast          | 20 min         | 2026-04-21 |
 | 2026-04-21 |   | Evaluation                       | BUSCO          | 1 h            | 2026-04-21 |
-| 2026-04-21 | Annotation             | Repeat masking                   | RepeatMasker   | 48 h           | 2026-04-28 |
+| 2026-04-21 | Annotation             | Repeat masking                   | RepeatMasker   | 10 h           | 2026-04-28 |
 | 2026-04-24 |         | Gene prediction                  | BRAKER3        | 48 h           | 2026-04-28 |
 | 2026-04-26 |             | Functional annotation            | eggNOGmapper   | 24 h           | 2026-04-28 |
 | 2026-05-04 | Differential Expression| RNA-seq mapping     | STAR           | 1 h            | 2026-05-04 |
