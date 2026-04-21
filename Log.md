@@ -18,5 +18,5 @@
 * Written slurm for RepeatMasker
 * Started to write slurm for BRAKER3
 * Started running Pilon
-* Started writing slurm for RepeatModeler
+* Written slurm for RepeatModeler
 
