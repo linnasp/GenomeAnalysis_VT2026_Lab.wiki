@@ -5,3 +5,10 @@ Results from Flye assembly:
 * Largest frg:	5054216
 * Scaffolds:	0
 * Mean coverage:	578
+
+Reuslts from BWA + SAMtools (flagstat)
+* Total reads: 41585752 + 0 in total (QC-passed reads + QC-failed reads)
+* Mapped reads: 99.52%
+* Properly paired reads: 98.02%
+* Singletons: 0.08%
+* 422003 + 0 with mate mapped to a different chr, 422003/41585752*100 = 1.01478%
