@@ -136,8 +136,7 @@ Deseq2
 
 Below is a graphic representation of the pipeline above.
 
-<img width="588" height="508" alt="DNA assembly (2)" src="https://github.com/user-attachments/assets/8e3052d9-d4a3-4527-b26f-c8cbdf858abc" />
-
+<img width="588" height="508" alt="DNA assembly (3)" src="https://github.com/user-attachments/assets/ac9621d5-e258-4429-874a-dafc31d066cd" />
 
 # Extra analysis
 
