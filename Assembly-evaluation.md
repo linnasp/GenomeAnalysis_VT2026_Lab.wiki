@@ -56,3 +56,4 @@ Dependencies and versions:
 	python: sys.version_info(major=3, minor=12, micro=3, releaselevel='final', serial=0)
 	busco: 5.8.2
 
+16/191.61x100=8.350
