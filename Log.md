@@ -17,8 +17,9 @@
 * Written slurm for BUSCO
 * Written slurm for RepeatMasker
 * Started to write slurm for BRAKER3
-* Started running Pilon
+* Started running Pilon (finished)
 * Written slurm for RepeatModeler
-* Run Quast
+* Run Quast (finished)
 * Run BUSCO
+* Run RepeatModeler
 
