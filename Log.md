@@ -19,4 +19,6 @@
 * Started to write slurm for BRAKER3
 * Started running Pilon
 * Written slurm for RepeatModeler
+* Run Quast
+* Run BUSCO
 
