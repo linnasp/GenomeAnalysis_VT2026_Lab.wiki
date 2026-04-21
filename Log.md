@@ -20,6 +20,6 @@
 * Started running Pilon (finished)
 * Written slurm for RepeatModeler
 * Run Quast (finished)
-* Run BUSCO
+* Run BUSCO (finished)
 * Run RepeatModeler
 
