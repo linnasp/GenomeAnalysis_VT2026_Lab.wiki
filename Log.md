@@ -24,3 +24,4 @@
 * Run RepeatModeler (finished)
 * Run RepeatMasker (finished)
 * Write slurm for FastQC for raw RNA seq
+* Write outline for slurm for Trimmomatic for RNA seq
