@@ -15,4 +15,5 @@
 20250421
 * Run BWA and SAMtools together
 * Written slurm for BUSCO
+* Written slurm for RepeatMasker
 
