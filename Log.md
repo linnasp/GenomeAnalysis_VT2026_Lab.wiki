@@ -22,5 +22,5 @@
 * Run Quast (finished)
 * Run BUSCO (finished)
 * Run RepeatModeler (finished)
-* Run RepeatMasker
+* Run RepeatMasker (finished)
 
