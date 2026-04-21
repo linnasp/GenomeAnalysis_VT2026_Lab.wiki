@@ -12,3 +12,7 @@ Reuslts from BWA + SAMtools (flagstat)
 * Properly paired reads: 98.02%
 * Singletons: 0.08%
 * 422003 + 0 with mate mapped to a different chr, 422003/41585752*100 = 1.01478%
+
+Results from Pilon:
+* Mean frags coverage: 303
+* Mean total coverage: 303
