@@ -16,4 +16,5 @@
 * Run BWA and SAMtools together
 * Written slurm for BUSCO
 * Written slurm for RepeatMasker
+* Started to write slurm for BRAKER3
 
