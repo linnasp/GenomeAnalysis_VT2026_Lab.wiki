@@ -21,5 +21,6 @@
 * Written slurm for RepeatModeler
 * Run Quast (finished)
 * Run BUSCO (finished)
-* Run RepeatModeler
+* Run RepeatModeler (finished)
+* Run RepeatMasker
 
