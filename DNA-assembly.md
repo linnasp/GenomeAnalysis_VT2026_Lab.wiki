@@ -16,3 +16,4 @@ Reuslts from BWA + SAMtools (flagstat)
 Results from Pilon:
 * Mean frags coverage: 303
 * Mean total coverage: 303
+* grep -c ">" /home/linnasp/GenomeAnalysis_VT2026_Lab/results/02_assembly/04_Pilon/pilon.fasta 43
