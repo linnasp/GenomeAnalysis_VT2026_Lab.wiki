@@ -23,4 +23,4 @@
 * Run BUSCO (finished)
 * Run RepeatModeler (finished)
 * Run RepeatMasker (finished)
-
+* Write slurm for FastQC for raw RNA seq
