@@ -15,7 +15,8 @@
 20250421
 * Run BWA and SAMtools together
 * Written slurm for BUSCO
-* Written slurm for RepeatMasker
+* Started writing slurm for RepeatMasker
 * Started to write slurm for BRAKER3
 * Started running Pilon
+* Started writing slurm for RepeatModeler
 
