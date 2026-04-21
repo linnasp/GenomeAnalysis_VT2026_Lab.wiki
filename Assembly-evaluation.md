@@ -24,3 +24,35 @@ auN                         2614920.7  2620103.4
 L50                         3          3        
 L90                         10         10       
 hastag N's per 100 kbp           0.00       0.00     
+
+## BUSCO
+
+C:9.3%[S:9.2%,D:0.1%],F:0.4%,M:90.3%,n:1614	   
+	150	Complete BUSCOs (C)			   
+	148	Complete and single-copy BUSCOs (S)	   
+	2	Complete and duplicated BUSCOs (D)	   
+	6	Fragmented BUSCOs (F)			   
+	1458	Missing BUSCOs (M)			   
+	1614	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	43	Number of scaffolds
+	43	Number of contigs
+	16854129	Total length
+	0.000%	Percent gaps
+	2 MB	Scaffold N50
+	2 MB	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	makeblastdb: 2.16.0+
+	tblastn: 2.16.0+
+	augustus: 3.5.0
+	gff2gbSmallDNA.pl: None
+	new_species.pl: None
+	etraining: None
+	python: sys.version_info(major=3, minor=12, micro=3, releaselevel='final', serial=0)
+	busco: 5.8.2
+
