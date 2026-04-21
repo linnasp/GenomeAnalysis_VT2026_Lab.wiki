@@ -1,7 +1,13 @@
-20250416
+20250415
 * Written and sent slerm for quality control with FastQC with the raw Illumina reads
 * Written and sent slerm for trimming with Trimmomatic with the raw Illumina reads
 * Written and sent slerm for quality control with FastQC with results from Trimmomatic
+
+20250416
+* Written slurm for BAM and SAMtools
+* Written slurm for Pilon
+* Written slurm for Quast
+* Started to write slurm for BUSCO
 
 20250420
 * Run Flye
