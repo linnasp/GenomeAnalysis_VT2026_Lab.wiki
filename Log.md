@@ -6,3 +6,6 @@
 20250420
 * Run Flye
 
+20250421
+* Run BWA and SAMtools together
+
