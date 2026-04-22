@@ -20,3 +20,6 @@ Input Read Pairs: 20979851 Both Surviving: 20737992 (98.85%) Forward Only Surviv
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/02ea45c1-4b52-4496-b6bb-e9f5d21a0a25" />
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/83a3ce4a-bd29-417d-96de-71896c2dd55d" />
+
+# FastQC RNA
+A lot of results, will be summarized with MultiQC
