@@ -31,3 +31,5 @@
 
 20260423
 * Run MultiQC for FastQC for RNA seq
+* Finished slurm for Trimmomatic for RNA seq
+* Run Trimmomatic for RNA seq
