@@ -28,3 +28,6 @@
 
 20260422
 * Ran FastQC for RNA seq
+
+20260423
+* Run MultiQC for FastQC for RNA seq
