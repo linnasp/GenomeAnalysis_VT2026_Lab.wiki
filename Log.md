@@ -33,3 +33,5 @@
 * Run MultiQC for FastQC for RNA seq
 * Finished slurm for Trimmomatic for RNA seq
 * Run Trimmomatic for RNA seq
+* Wrote slurm for FastQC for trimmed RNA seq
+* Wrote slurm for MultiQC for FastQC for trimmed RNA seq
