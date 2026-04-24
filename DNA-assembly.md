@@ -17,3 +17,5 @@ Results from Pilon:
 * Mean frags coverage: 303
 * Mean total coverage: 303
 * grep -c ">" /home/linnasp/GenomeAnalysis_VT2026_Lab/results/02_assembly/04_Pilon/pilon.fasta 43
+Visulized with Bandage:
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/dbbaa7bd-3c8f-46ab-80fa-dd2cfa8e5e4e" />
