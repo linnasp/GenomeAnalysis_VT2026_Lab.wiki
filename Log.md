@@ -38,3 +38,4 @@
 
 20260423
 * Run Trimmomatic for each file one by one
+* Started slurm for HISAT2 (and STAR)
