@@ -192,11 +192,9 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-04-21 |                        | Evaluation                     | BUSCO          | 1 h   | 2026-04-21 |
 | 2026-04-21 | Annotation             | TE family identification | RepeatModeler   | 10 h  | 2026-04-21 |
 | 2026-04-21 | | Repeat masking                 | RepeatMasker   | 10 h  | 2026-04-28 |
-
 | 2026-04-24 | RNA preprocessing      | Quality control                | FastQC         | 20 min |            |
 | 2026-04-24 |                        | Read trimming                  | Trimmomatic    | 2 h   |            |
 | 2026-04-24 |                        | Quality control                | FastQC         | 20 min |            |
-
 | 2026-04-26 | RNA-seq mapping        | Read alignment                 | STAR/HISAT2    | 1 h   | 2026-05-04 |
 | 2026-04-28 | Annotation             | Gene prediction                | BRAKER3        | 48 h  | 2026-04-28 |
 | 2026-04-30 |                        | Functional annotation          | eggNOGmapper   | 24 h  | 2026-04-28 |
