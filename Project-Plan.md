@@ -100,7 +100,7 @@ RepeatMasker
 
 BRAKER3
 * Gene prediction and structural annotation
-* Input: Softmasked FASTA file (output of RepeatMasker) + RNA-information (output from STAR)
+* Input: Softmasked FASTA file (output of RepeatMasker) + RNA-information (output from STAR(Hisat2)
 * Output: Map of annotation files 
 * Running time: ~ 32 h
 
@@ -112,17 +112,23 @@ eggNOGmapper
 
 ### Differential Expression Analysis
 
-The RNA-seq analysis will be conducted first by mapping the sequences using STAR, followed by counting reads mapping to genomic features using featureCounts. Then, Deseq2 will be used to conduct the differential expression analysis.
+The RNA-seq analysis will be conducted first by mapping the sequences using STAR, followed by counting reads mapping to genomic features using featureCounts. Then, Deseq2 will be used to conduct the differential expression analysis. Instea dof STAR, Hisat2 cna be used.
 
 STAR
 * Mapping
 * Input: Trimmed RNA-seq reads (FASTQ files) + Polished genome assembly (Pilon output [FASTA file])
 * Output: BAM file (mapping and aligment information)
-* Running time: ~ 30 min
+* Running time: ~ 24 h
+
+Hisat2
+* Mapping
+* Input: Trimmed RNA-seq reads (FASTQ files) + Polished genome assembly (Pilon output [FASTA file])
+* Output: BAM file (mapping and aligment information)
+* Running time: ~ 12 h
 
 featureCounts
 * Quantification of gene expression
-* Input: BAM file (STAR output) + Gene annotation file (output from BRAKER3 or eggNOGmapper)
+* Input: BAM file (STAR/Hisat2 output) + Gene annotation file (output from BRAKER3 or eggNOGmapper)
 * Output: Count table conting the number of reads mapped
 * Running time: ~ 12 h
 
@@ -164,7 +170,7 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-04-21 | Annotation             | Repeat masking                   | RepeatMasker   | 10 h           | 2026-04-28 |
 | 2026-04-24 |         | Gene prediction                  | BRAKER3        | 48 h           | 2026-04-28 |
 | 2026-04-26 |             | Functional annotation            | eggNOGmapper   | 24 h           | 2026-04-28 |
-| 2026-05-04 | Differential Expression| RNA-seq mapping     | STAR           | 1 h            | 2026-05-04 |
+| 2026-05-04 | Differential Expression| RNA-seq mapping     | STAR/Hisat2           | 1 h            | 2026-05-04 |
 | 2026-05-04 || Read counting                    | featureCounts  | 12 h           | 2026-05-19 |
 | 2026-05-05 || Differential expression analysis | DESeq2         | 1 h            | 2026-05-19 |
 
@@ -201,6 +207,7 @@ The project will follow the following structure.
 │   │   ├── 02_eggNOGmapper/
 │   ├── 06_DEA/
 │   │   ├── 01_STAR/
+│   │   ├── 01_Hisat2/
 │   │   ├── 02_featureCounts/
 │   │   ├── 03_DESeq2/
 ├── code/
