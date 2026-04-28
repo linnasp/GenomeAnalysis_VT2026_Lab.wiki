@@ -43,3 +43,4 @@
 20260428
 * Run FastQC for trimmed RNA
 * Created slurm for index and mapping with Hisat2
+* Ran MultiQC after trimmed sequences
