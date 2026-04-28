@@ -178,7 +178,7 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-04-30 |                        | Functional annotation          | eggNOGmapper   | 24 h  | 2026-05-05 |
 | 2026-05-01 | Differential Expression| Read counting                  | featureCounts  | 12 h  | 2026-05-05 |
 | 2026-05-02 |                        | Differential expression analysis | DESeq2      | 1 h   | 2026-05-05 |
-| 2026-05-05 | Extra analysis   | Assembly and annotation of the chloroplast | GetOrganelle |   | 2026-05-08 |
+| 2026-05-05 | Extra analysis   | Chloroplast analysis | GetOrganelle |   | 2026-05-08 |
 
 
 Final presentations will be held 2025-05-22. Therefore, the weeks between 2026-05-05 and 2025-05-22 will be used to create and practise for this and eventually doing extra analysis. 
