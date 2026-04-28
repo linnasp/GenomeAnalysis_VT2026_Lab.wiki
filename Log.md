@@ -39,3 +39,7 @@
 20260423
 * Run Trimmomatic for each file one by one
 * Started slurm for HISAT2 (and STAR)
+
+20260428
+* Run FastQC for trimmed RNA
+* Created slurm for index and mapping with Hisat2
