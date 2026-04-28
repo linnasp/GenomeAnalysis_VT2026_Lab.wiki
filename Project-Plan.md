@@ -169,10 +169,10 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-04-21 |   | Evaluation                       | BUSCO          | 1 h            | 2026-04-21 |
 | 2026-04-21 | Annotation             | Repeat masking                   | RepeatMasker   | 10 h           | 2026-04-28 |
 | 2026-04-24 |         | Gene prediction                  | BRAKER3        | 48 h           | 2026-04-28 |
-| 2026-04-26 |             | Functional annotation            | eggNOGmapper   | 24 h           | 2026-04-28 |
-| 2026-05-04 | Differential Expression| RNA-seq mapping     | STAR/Hisat2           | 1 h            | 2026-05-04 |
-| 2026-05-04 || Read counting                    | featureCounts  | 12 h           | 2026-05-19 |
-| 2026-05-05 || Differential expression analysis | DESeq2         | 1 h            | 2026-05-19 |
+| 2026-04-26 |             | Functional annotation            | eggNOGmapper   | 24 h | 2026-04-28 |
+| 2026-05-04 | Differential Expression| RNA-seq mapping | STAR/Hisat2 | 1 h  | 2026-05-04 |
+| 2026-05-04 || Read counting | featureCounts  | 12 h| 2026-05-19 |
+| 2026-05-05 || Differential expression analysis | DESeq2 | 1 h | 2026-05-19 |
 
 Final presentations will be held 2025-05-22. Therefore, the weeks between 2026-05-05 and 2025-05-22 will be used to create and practise for this and eventually doing extra analysis. 
 
