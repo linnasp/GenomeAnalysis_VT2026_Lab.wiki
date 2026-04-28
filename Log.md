@@ -46,4 +46,5 @@
 * Ran MultiQC after trimmed sequences
 * Run Hisat2
 * Create slurm for BRAKER3
-* Create slurm for eggNOG mapper
+* Create outline-slurm for eggNOG mapper
+* Create outline-slurm for featureCounts
