@@ -195,13 +195,13 @@ The estimated times are based on the times from the individual softwares with so
 | 2026-04-24 | RNA preprocessing      | Quality control                | FastQC         | 20 min |            |
 | 2026-04-24 |                        | Read trimming                  | Trimmomatic    | 2 h   |            |
 | 2026-04-24 |                        | Quality control                | FastQC         | 20 min |            |
-| 2026-04-26 | RNA-seq mapping        | Read alignment                 | STAR/HISAT2    | 1 h   | 2026-05-04 |
-| 2026-04-28 | Annotation             | Gene prediction                | BRAKER3        | 48 h  | 2026-04-28 |
-| 2026-04-30 |                        | Functional annotation          | eggNOGmapper   | 24 h  | 2026-04-28 |
-| 2026-05-01 | Differential Expression| Read counting                  | featureCounts  | 12 h  | 2026-05-19 |
-| 2026-05-02 |                        | Differential expression analysis | DESeq2      | 1 h   | 2026-05-19 |
+| 2026-04-26 | RNA-seq mapping        | Read alignment                 | STAR/HISAT2    | 1 h   | 2026-05-05 |
+| 2026-04-28 | Annotation             | Gene prediction                | BRAKER3        | 48 h  | 2026-05-05 |
+| 2026-04-30 |                        | Functional annotation          | eggNOGmapper   | 24 h  | 2026-05-05 |
+| 2026-05-01 | Differential Expression| Read counting                  | featureCounts  | 12 h  | 2026-05-05 |
+| 2026-05-02 |                        | Differential expression analysis | DESeq2      | 1 h   | 2026-05-05 |
 
-Final presentations will be held 2025-05-22. Therefore, the weeks between 2026-05-02 and 2025-05-22 will be used to create and practise for this and eventually doing extra analysis. 
+Final presentations will be held 2025-05-22. Therefore, the weeks between 2026-05-05 and 2025-05-22 will be used to create and practise for this and eventually doing extra analysis. 
 
 DNA assembly and Annotation require more time than other steps and it is therefore crucial that I can start those in time. 
 
