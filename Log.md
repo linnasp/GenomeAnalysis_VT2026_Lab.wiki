@@ -48,3 +48,4 @@
 * Create slurm for BRAKER3
 * Create outline-slurm for eggNOG mapper
 * Create outline-slurm for featureCounts
+* Started running BRAKER3
