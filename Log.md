@@ -55,3 +55,7 @@
 
 20260511
 * Finished BRAKER3
+
+20260513
+* Started running eggNOGG mapper
+* Started running featureCount
