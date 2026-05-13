@@ -5,6 +5,7 @@ Results from Flye assembly:
 * Largest frg:	5054216
 * Scaffolds:	0
 * Mean coverage:	578
+* <img width="745" height="75" alt="image" src="https://github.com/user-attachments/assets/0d5f5138-0392-4788-9840-a101f5d94345" />
 
 Reuslts from BWA + SAMtools (flagstat)
 * Total reads: 41585752 + 0 in total (QC-passed reads + QC-failed reads)
