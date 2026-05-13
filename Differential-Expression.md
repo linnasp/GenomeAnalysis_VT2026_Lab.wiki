@@ -5,3 +5,6 @@ Hisat2
 * Heat_1: 8.96% overall alignment rate
 * Heat_2: 8.82% overall alignment rate
 * Heat_3: 9.50% overall alignment rate
+
+featureCount
+* Successfully assigned alignments : around 8%
