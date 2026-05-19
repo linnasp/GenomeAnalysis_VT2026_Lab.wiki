@@ -1,4 +1,4 @@
-
+The raw data for chromosome 3 was accessed. Using software *FastQC*.   
 
 # FastQC
 
