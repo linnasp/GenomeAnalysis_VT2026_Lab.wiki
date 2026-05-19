@@ -1,5 +1,6 @@
 The raw data for chromosome 3 was accessed. Using software *FastQC*.   
 
+
 ### Quality Control of Forward Reads (R1)
 
 <figure>
