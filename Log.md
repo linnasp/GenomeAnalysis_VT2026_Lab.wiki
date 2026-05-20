@@ -59,3 +59,13 @@
 20260513
 * Started running eggNOGG mapper
 * Started running featureCount
+
+202060515
+* Started writing code in R for DESEq2
+
+20260519
+* Plotted and interpreted results in R
+* Started on formulating Wiki
+
+20260520
+* Worked on completing Wiki
