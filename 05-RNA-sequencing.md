@@ -19,3 +19,4 @@ The alignment of chromosome 3 constituted around 8.8% of the entire genome. Ther
 Annotation was then conducted as described in [Annotation](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/06-Annotation).
 
 # 3. Read quantification using featureCount
+The output of *featureCounts* is a count matrix that displays the exact number of raw RNA-Seq reads mapped to each gene across all samples, allowing observations of gene activity and the essential data to later conduct a differential expression analysis (DEA).
