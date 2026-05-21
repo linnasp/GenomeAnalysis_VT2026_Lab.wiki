@@ -3,40 +3,10 @@ This next part of the project includes evaluations of the de novo assembly as we
 # 1. QUAST
 QUAST is a quality assessment tool for genome assemblies. It evaluates the Flye and Pilon assembly and will be able to assess whether the polishing produced an assembly of higher quality. Statistics of the results is seen below in Table 1. 
 
+*Table 1. QUAST assembly statistics comparing the initial de novo Flye assembly with the post-BWA Pilon polished genome assembly.*
 
-
-## Quast
-All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
-
-Table 1
- 
-Statistics without reference Flye   Pilon (polished)  (title)
-# contigs                   43         43       
-# contigs (>= 0 bp)         43         43       
-# contigs (>= 1000 bp)      43         43       
-# contigs (>= 5000 bp)      36         36       
-# contigs (>= 10000 bp)     34         35       
-# contigs (>= 25000 bp)     25         25       
-# contigs (>= 50000 bp)     18         18       
-Largest contig              5054216    5064332  
-Total length                16823629   16854129 
-Total length (>= 0 bp)      16823629   16854129 
-Total length (>= 1000 bp)   16823629   16854129 
-Total length (>= 5000 bp)   16799781   16830248 
-Total length (>= 10000 bp)  16780217   16820662 
-Total length (>= 25000 bp)  16625363   16655617 
-Total length (>= 50000 bp)  16373424   16403140 
-GC (%)                      42.06      41.89    
-N50                         2073827    2078026  
-N90                         366595     367378   
-auN                         2614920.7  2620103.4
-L50                         3          3        
-L90                         10         10  
-Per base quality (title)     
-# N's per 100 kbp           0.00       0.00  
-# N's           0.00       0.00   
-
-| **Statistics without reference**| **Flye** | **Pilon (Polished)** |
+| **Statistics without reference** | **Flye** | **Pilon (Polished)** |
+| :--- | :---: | :---: |
 | No. contigs | 43 | 43 |
 | No. contigs (>= 0 bp) | 43 | 43 |
 | No. contigs (>= 1000 bp) | 43 | 43 |
@@ -62,39 +32,34 @@ Per base quality (title)
 | No. N's per 100 kbp | 0.00 | 0.00 |
 | No. N's | 0 | 0 |
 
-*Table 1. QUAST assembly statistics comparing the initial de novo Flye assembly (draft) with the post-BWA Pilon polished genome assembly.*
+  
+From *QUAST* it is seen that the number of contigs, N50, N90, and GC content stayed the same while a slight increase in contig length was observed possibly due to missing deletions being filled in by *Pilon*. This suggests that polishing improved base-level accuracy without affecting the overall structure, order, or organization of the assembly. Moving forward, the *Pilon* assembly will be used. \`Figure 1A\` in the reference article (Zhou X *et al*., 2023), reports a GC ratio of 41.86%, highly consistent with the GC ratio of 41.89% from the polished assembly.
 
-*Table 1. QUAST assembly statistics comparing the initial de novo Flye assembly (draft) with the post-BWA Pilon polished genome assembly.*
+The cumulative length of both assemblies, shown below in Figure 1, shows a high degree of consistency between them. The conclusion that *Pilon* did not introduce any major structural differences can be drawn.
 
-## BUSCO
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c99eaad1-0683-48ab-a438-32c3600579ac" width="60%" />
+</p>
 
-C:9.3%[S:9.2%,D:0.1%],F:0.4%,M:90.3%,n:1614	   
-	150	Complete BUSCOs (C)			   
-	148	Complete and single-copy BUSCOs (S)	   
-	2	Complete and duplicated BUSCOs (D)	   
-	6	Fragmented BUSCOs (F)			   
-	1458	Missing BUSCOs (M)			   
-	1614	Total BUSCO groups searched		   
+<p align="center">
+  <em><strong>Figure 1.</strong> QUAST cumulative length plot between the Flye assembly and the polished Pilon assembly.</em>
+</p>
 
-Assembly Statistics:
-	43	Number of scaffolds
-	43	Number of contigs
-	16854129	Total length
-	0.000%	Percent gaps
-	2 MB	Scaffold N50
-	2 MB	Contigs N50
+## BUSCO (genome assembly completeness)
+  
+BUSCO (Benchmarking Universal Single-Copy Orthologs) is a tool to assess “genome assembly completeness based on evolutionarily conserved genes” (Uppsala University VT2026). The pre-computed lineage dataset `embryophyta_odb10` (found at https://busco.ezlab.org/list\_of\_lineages.html) was used with 1 614 conserved plant orthologs (the *N. japonicum* moss is part of the embryophyta).
 
+**Table 2.** *BUSCO completeness assessment of the polished Pilon assembly using the embryophyta_odb10 lineage dataset.*
 
-Dependencies and versions:
-	hmmsearch: 3.4
-	bbtools: None
-	makeblastdb: 2.16.0+
-	tblastn: 2.16.0+
-	augustus: 3.5.0
-	gff2gbSmallDNA.pl: None
-	new_species.pl: None
-	etraining: None
-	python: sys.version_info(major=3, minor=12, micro=3, releaselevel='final', serial=0)
-	busco: 5.8.2
+| BUSCO Status | Count | Percentage (%) |
+| :--- | :---: | :---: |
+| **Complete BUSCOs (C)** | **150** | **9.3%** |
+| &nbsp;&nbsp;&nbsp;&nbsp;*Single-copy (S)* | 148 | 9.2% |
+| &nbsp;&nbsp;&nbsp;&nbsp;*Duplicated (D)* | 2 | 0.1% |
+| **Fragmented BUSCOs (F)** | **6** | **0.4%** |
+| **Missing BUSCOs (M)** | **1 458** | **90.3%** |
+| **Total BUSCO groups searched (n)** | **1 614** | **100.0%** |
 
-16/191.61x100=8.350
+A score of 9.3% indicates that 9.3% of the expected near-universal single-copy orthologs were found in the assembly when compared to the `embryophyta_odb10` lineage dataset. 
+
+The total length of the Pilon assembly for chromosome 3 was 16,854,129 bp, which corresponds to approximately 8.8% of the complete genome size of 191,608,406 bp reported in \`Table 1\` of the reference article (Zhou X *et al*., 2023). Consequently, the presumably low BUSCO completeness score of 9.3% is proportional to the fraction of the genome that was actually assembled and it seems that the vast majority of the relevant information of chromosome 3 has been assembled. 
