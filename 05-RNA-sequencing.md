@@ -16,6 +16,6 @@ Mapping statistics produced by *HISAT2* of overall alignment rates:
 The alignment of chromosome 3 constituted around 8.8% of the entire genome. Therefore, an overall alignment rate of 8.5-9.5% seems accurate as the reads were mapped only to chromosome 3, and not the entire genome.
 
 # 2. Annotation
-Annotation was then conducted as described in 
+Annotation was then conducted as described in [Annotation](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/06-Annotation).
 
 # 3. Read quantification using featureCount
