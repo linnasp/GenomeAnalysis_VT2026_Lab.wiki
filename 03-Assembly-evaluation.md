@@ -36,18 +36,14 @@ Per base quality (title)
 # N's per 100 kbp           0.00       0.00  
 # N's           0.00       0.00   
 
-All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
-
-All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "\# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
-
 | **Statistics without reference**| **Flye** | **Pilon (Polished)** |
-| \# contigs | 43 | 43 |
-| \# contigs (>= 0 bp) | 43 | 43 |
-| \# contigs (>= 1000 bp) | 43 | 43 |
-| \# contigs (>= 5000 bp) | 36 | 36 |
-| \# contigs (>= 10000 bp) | 34 | 35 |
-| \# contigs (>= 25000 bp) | 25 | 25 |
-| \# contigs (>= 50000 bp) | 18 | 18 |
+| No. contigs | 43 | 43 |
+| No. contigs (>= 0 bp) | 43 | 43 |
+| No. contigs (>= 1000 bp) | 43 | 43 |
+| No. contigs (>= 5000 bp) | 36 | 36 |
+| No. contigs (>= 10000 bp) | 34 | 35 |
+| No. contigs (>= 25000 bp) | 25 | 25 |
+| No. contigs (>= 50000 bp) | 18 | 18 |
 | Largest contig (bp) | 5 054 216 | 5 064 332 |
 | Total length (bp) | 16 823 629 | 16 854 129 |
 | Total length (>= 0 bp) | 16 823 629 | 16 854 129 |
@@ -63,8 +59,10 @@ All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e
 | L50 | 3 | 3 |
 | L90 | 10 | 10 |
 | **Per base quality** | | |
-| \# N's per 100 kbp | 0.00 | 0.00 |
-| \# N's | 0 | 0 |
+| No. N's per 100 kbp | 0.00 | 0.00 |
+| No. N's | 0 | 0 |
+
+*Table 1. QUAST assembly statistics comparing the initial de novo Flye assembly (draft) with the post-BWA Pilon polished genome assembly.*
 
 *Table 1. QUAST assembly statistics comparing the initial de novo Flye assembly (draft) with the post-BWA Pilon polished genome assembly.*
 
