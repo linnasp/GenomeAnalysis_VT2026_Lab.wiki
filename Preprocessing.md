@@ -85,7 +85,7 @@ After trimming, *FastQC* was used again in order to assess the improvement in re
 
 No bigger changes after trimming were observed. It can be explained by the fact that both the R1 and R2 before trimming, had zero sequences that were flagged as poor quality. Slight improvements can be seen for per base sequence quality. 
 
-# 3. RNA-seq
+# 3. Quality control of RNA-seq
 Following the same steps as above, quality control was conducted of the RNA sequences before and after trimming. In total, 6 samples were used; 3 control and 3 after exposure to heat. *MultiQC*, a software used to create plots from multiple analyses, was used to summarise the results. Looking at the mean quality scores of all the samples, before and after trimming, it is seen that while the overall quality remained consistently high, the end of the samples have seen improvement.
 
 <p align="center">
