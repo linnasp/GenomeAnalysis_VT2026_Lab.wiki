@@ -1,3 +1,11 @@
+The raw data for chromosome 3 was accessed. The DNA analysis utilises Illumina short-reads and Nanopore long-reads while RNA-seq additionally requires RNA from samples of the moss before and after exposure to heat. Using software *FastQC,* the quality of the reads were evaluated. The reads were trimmed using software *Trimmomatic*.
+
+# 1. Quality control of Nanopore long-reads
+The long-reads were already clean and require no preprocessing.
+
+# 2. Quality control of raw Illumina short-reads
+## 2.1. FastQC
+The Illumina short-reads were assessed using *FastQC*. The per base sequence quality and per base sequence content for R1 and R2 can be seen below. 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3d58e25a-ee50-4497-a399-d0a57e9f51b1" width="45%" />
@@ -26,6 +34,25 @@
 <p align="center">
   <em><strong>Figure 2.</strong> Quality control of raw Illumina Reverse Reads (R2) using FastQC showcasing (a) per base sequence quality and (b) per base sequence content.</em>
 </p>
+
+## 2.2 Trimmomatic
+Using *Trimmomatic* the Illumina raw reads were trimmed. If bases at the end and beginning had a Phred quality score lower than 3, they were cut off. The sliding window (over 4 bases) clipped reads with a lower Phred score than 15\. 
+
+| Phred Quality Score	 | Base call accuracy |
+| :---- | :---- |
+| 3 | 50% |
+| 15 | 96.8% |
+
+After trimming, the following statistics were given:
+
+* **Total input**: 20,979,851 raw read pairs.  
+* **Both surviving (paired)**: 20,737,992 pairs (98.85%) retained for downstream analysis.  
+* **Forward only surviving**: 147,044 reads (0.70%) retained as single-end.  
+* **Reverse only surviving**: 88,049 reads (0.42%) retained as single-end.  
+* **Dropped**: 6,766 pairs (0.03%) discarded due to low quality or short length.
+
+## 2.3 FastQC after trimmming
+After trimming, *FastQC* was used again in order to assess the improvement in read quality. The result is seen below.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6d13c713-c18b-4c0c-aaf1-b2f7263713a5" width="45%" />
@@ -56,34 +83,21 @@
   <em><strong>Figure 4.</strong> Quality control of trimmed Illumina Reverse Reads (R2) using FastQC showcasing (a) per base sequence quality and (b) per base sequence content. After trimming, FastQC was used again in order to assess the improvement in read quality.</em>
 </p>
 
----
+No bigger changes after trimming were observed. It can be explained by the fact that both the R1 and R2 before trimming, had zero sequences that were flagged as poor quality. Slight improvements can be seen for per base sequence quality. 
 
-# FastQC
+# 3 RNA-seq
+Following the same steps as above, quality control was conducted of the RNA sequences before and after trimming. In total, 6 samples were used; 3 control and 3 after exposure to heat. *MultiQC*, a software used to create plots from multiple analyses, was used to summarise the results. Looking at the mean quality scores of all the samples, before and after trimming, it is seen that while the overall quality remained consistently high, the end of the samples have seen improvement.
 
-## FastQC raw Illumina
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/90af0275-da72-492f-b7df-43823f4bc6c8" width="48%" />
+  <img src="https://github.com/user-attachments/assets/593ae5c2-f66f-4f2a-b21b-60403edee84e" width="48%" />
+</p>
 
-### R1
+<p align="center">
+  <strong>a)</strong> Before trimming &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>b)</strong> After trimming
+</p>
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/6bbc0dd5-d643-421f-8a57-4d30fbf0d847" />
-
-### R2
-
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/951429bd-9eb4-4e63-80b0-ed8079122a9a" />
-
-# Trimmomatic
-
-Input Read Pairs: 20979851 Both Surviving: 20737992 (98.85%) Forward Only Surviving: 147044 (0.70%) Reverse Only Surviving: 88049 (0.42%) Dropped: 6766 (0.03%)
-
-
-### FastQC with trimmed Illumina, output from Trimmomatic
-
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/02ea45c1-4b52-4496-b6bb-e9f5d21a0a25" />
-
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/83a3ce4a-bd29-417d-96de-71896c2dd55d" />
-
-# FastQC RNA
-A lot of results, will be summarized with MultiQC
-<img width="1200" height="800" alt="fastqc_per_base_sequence_quality_plot" src="https://github.com/user-attachments/assets/51073ef1-6a4f-46bf-aa86-968c41f0dca7" />
-
-After trimming RNA
-<img width="1200" height="800" alt="fastqc_per_base_sequence_quality_plot (1)" src="https://github.com/user-attachments/assets/3e1dded7-fd77-4107-a308-1dcb74312cbd" />
+<p align="center">
+  <em><strong>Figure 4.</strong> MultiQC summary of per base sequence quality for RNA-seq samples (a) before trimming and (b) after trimming. Trimming effectively improved the quality scores, particularly at the end of the sequence.</em>
+</p>
