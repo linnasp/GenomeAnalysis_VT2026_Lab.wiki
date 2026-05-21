@@ -24,7 +24,10 @@ It is seen that a slightly higher number of transcripts compared to genes has be
 
 Functional annotation was then conducted using *eggNOGmapper*. It uses ortholog groups to transfer information across species and annotate functions. The mapper was told to search for proteins using DIAMOND which performs sensitive protein alignments at tree-of-life scale (eggNOGG-mapper, 2021). *eggNOGmapper* produces, for example, Gene Ontology (GO) annotations and KEGG pathways. GO terms describe functions proteins have and biological processes they take part of. KEGG pathways give information about molecular interaction and relation networks. The mapper was told to only include GO terms that have been experimentally proven in order to increase reliability. *eggNOGmapper* will be able to identify what genes are involved in heat shock response for the moss.
 
-Statistical results from *eggNOGmapper* is seen in table 1 below.
+Statistical results from *eggNOGmapper* is seen in Table 1 below.
+
+*Table 1. Statistical results from *eggNOGmapper*, including number of transcripts with functional hits, descriptions, and GO terms.*
+
 
 | Feature | Count | Percentage |
 | :--- | :---: | :---: |
