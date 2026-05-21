@@ -50,10 +50,17 @@ _bwa-mem2_ was used to first create an index to facilitate mapping. The result f
 * **Properly paired**: 98.02%  
 * **Singletons**: 0.08%
 
+It is seen that 99.52% of the Illumina short-reads could be mapped to the *Flye* assembly. The high "properly paired" percentage indicates the assembly is structurally correct, confirming that the genomic pieces were put together in the right order, orientation, and distance.
 
 ## 2.2. Pilon
+After a successful mapping of the short-reads to the assembly using *BWA*, *Pilon* was used in order to polish the assembly and improve its quality. *Pilon* uses short-reads alignment against long-reads assemblies to identify inconsistencies between the input genome and the mapped reads.
 
+Statistical outputs produced by *Pilon*:
 
+* **Mean frags coverage:** 303  
+* **Mean total coverage**: 303
+
+A coverage of 303 means that every position in the *Flye* assembly is covered by 303 unique DNA fragments. High coverage provides strong support for error correction and increases confidence in the polished assembly.
 
 Results from Flye assembly:
 * Total length:	16823629
