@@ -15,8 +15,17 @@ After running *DESeq*, a summary of the results were obtained:
 
 With *DEseq2*, a PCA plot, volcano plot, and a heat map was created.
 
+## Size per sample
+<img width="1088" height="703" alt="size_per_sample" src="https://github.com/user-attachments/assets/35367e21-3dce-4cf3-837a-69cedf1da20a" />
+
+
 ## 1.1. PCA Plot
+<img width="1088" height="703" alt="PCA" src="https://github.com/user-attachments/assets/06a76d03-1f79-4b83-a33a-819c09e1982f" />
+
 
 ## 1.2. Volcano Plot
+<img width="1088" height="703" alt="volcano_plot" src="https://github.com/user-attachments/assets/92222722-26bd-40cc-955f-92b8cd31d4d4" />
+
 
 ## 1.3. Heat Map
+<img width="1088" height="703" alt="heat_map" src="https://github.com/user-attachments/assets/9d8ef216-f51b-43cb-bf7a-161490266cd1" />
