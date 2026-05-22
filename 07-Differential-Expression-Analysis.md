@@ -13,7 +13,7 @@ After running *DESeq*, a summary of the results were obtained:
 * **Outliers**: 11 genes (0.6%) – removed due to extreme variation within replicates  
 * **Low Counts**: 0 genes (0%) – none filtered out due to low read numbers
 
-With *DEseq2*, a PCA plot, volcano plot, and a heat map was created.
+After usage of *DEseq2* a PCA plot, volcano plot, and a heat map was created.
 
 
 <p align="center">
