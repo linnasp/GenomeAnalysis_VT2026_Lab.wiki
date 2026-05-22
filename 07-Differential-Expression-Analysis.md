@@ -25,7 +25,7 @@ After usage of *DEseq2* a PCA plot, volcano plot, and a heat map was created usi
 
 ## 1.1. PCA Plot
 
-A principal component analysis (PCA) was conducted. A PCA uses linear combinations in order to reduce the number of variables to plot allowing for quick overview of patterns in samples. The PCA plot, below in Figure 2, showcases grouping of the heat treated samples in the lower right corner. Partial grouping of the control samples can also be seen in the lower left corner. A possible reason why sample `Control_1` is found in the upper part of the plot, closer to the center, could be a result of improper handling and processing of the sample.
+A principal component analysis (PCA) was conducted. A PCA uses linear combinations in order to reduce the number of variables to plot allowing for quick overview of patterns in samples. The PCA plot, below in Figure 2, showcases grouping of the heat treated samples in the lower right corner. Partial grouping of the control samples can also be seen in the lower left corner. A possible reason why sample `Control_1` is found in the upper part of the plot, closer to the center, could be a result of improper handling and processing of the sample. Another reason could be that RNA is reactive and easily breaks down. `Control_1` could also at the time have been transcribing slightly different proteins compared to `Control_2` and `Control_3`.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/06a76d03-1f79-4b83-a33a-819c09e1982f" width="60%" />
@@ -78,7 +78,7 @@ Information about the 10 most relevent genes were provided as seen in Tabel 1 be
   <em><strong>Figure 4.</strong> Heat Map showcasing the conducted differential expression analysis. </em>
 </p>
 
-A heat map is another way to visualize differential expression. The heat map in Figure 4 shows the 30 most variable genes. The figure shows a clear contrast in expression profiles between control and heat treated samples.
+A heat map is another way to visualize differential expression. The heat map in Figure 4 shows the 30 most variable genes. The figure shows a clear contrast in expression profiles between control and heat treated samples. 
 
 # 1.4. Functional annotation analysis
 
