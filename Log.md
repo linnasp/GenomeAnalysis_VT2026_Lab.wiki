@@ -70,5 +70,9 @@
 20260520
 * Worked on completing Wiki
 
-20260520
+20260521
 * Continued to work on the Wiki
+
+20260522
+* Finished working on the Wiki
+* Turned in GitHub-page
