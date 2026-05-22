@@ -10,4 +10,4 @@ In the bar to the right, the project plan, complete description of the work done
 
 # Short description of project
 
-In this project, a de novo genome assembly was constructed from preprocessed short and long DNA reads, evaluated and masked for repeats. This genome was then annotated in order to predict gene functions of genes significantly regulated under heat shock provided by a differential expression analysis.
+In this project, a de novo genome assembly was constructed from preprocessed short and long DNA reads, evaluated and masked for repeats. This genome was then annotated in order to predict gene functions of genes, provided by a differential expression analysis, significantly regulated under heat shock.
