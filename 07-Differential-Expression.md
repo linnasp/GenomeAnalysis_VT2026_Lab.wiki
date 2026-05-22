@@ -15,17 +15,53 @@ After running *DESeq*, a summary of the results were obtained:
 
 With *DEseq2*, a PCA plot, volcano plot, and a heat map was created.
 
+
+<p align="center">
+  <img src="" width="60%" />
+</p>
+
+<p align="center">
+  <em><strong>Figure #.</strong> figure text.</em>
+</p>
+
 ## Size per sample
-<img width="1088" height="703" alt="size_per_sample" src="https://github.com/user-attachments/assets/35367e21-3dce-4cf3-837a-69cedf1da20a" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/35367e21-3dce-4cf3-837a-69cedf1da20a" width="60%" />
+</p>
+
+<p align="center">
+  <em><strong>Figure 1.</strong> Size per sample for each sample before and after treatment with heat.</em>
+</p>
 
 
 ## 1.1. PCA Plot
-<img width="1088" height="703" alt="PCA" src="https://github.com/user-attachments/assets/06a76d03-1f79-4b83-a33a-819c09e1982f" />
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/06a76d03-1f79-4b83-a33a-819c09e1982f" width="60%" />
+</p>
+
+<p align="center">
+  <em><strong>Figure 2.</strong> PCA plot containing all the samples before and after treatment with heat.</em>
+</p>
 
 ## 1.2. Volcano Plot
-<img width="1088" height="703" alt="volcano_plot" src="https://github.com/user-attachments/assets/92222722-26bd-40cc-955f-92b8cd31d4d4" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/92222722-26bd-40cc-955f-92b8cd31d4d4" width="60%" />
+</p>
+
+<p align="center">
+  <em><strong>Figure 3.</strong> Volcano plot showcasing the conducted differential expression analysis using DESeq2 where the 10 most relevent genes have been named.</em>
+</p>
 
 
 ## 1.3. Heat Map
-<img width="1088" height="703" alt="heat_map" src="https://github.com/user-attachments/assets/9d8ef216-f51b-43cb-bf7a-161490266cd1" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9d8ef216-f51b-43cb-bf7a-161490266cd1" width="60%" />
+</p>
+
+<p align="center">
+  <em><strong>Figure 4.</strong> Heat Map showcasing the conducted differential expression analysis. </em>
+</p>
