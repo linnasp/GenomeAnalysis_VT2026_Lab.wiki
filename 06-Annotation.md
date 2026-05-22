@@ -34,3 +34,44 @@ Statistical results from *eggNOGmapper* is seen in Table 1 below.
 | **Transcripts with GO Terms** | 791 | 25.0% |
 
 *eggNOGGmapper* was able to annotate 61.9% of the chromosome. The function of the rest remains unknown. 
+
+Statistical results from *eggNOGmapper* listing the 10 most common GO terms, KEGG orthologs, and KEGG pathways and how many times they were present.
+
+GO terms
+
+* GO:0005575: 680 times  
+* GO:0005623: 671 times  
+* GO:0044464: 670 times  
+* GO:0008150: 630 times  
+* GO:0005622: 604 times  
+* GO:0044424: 602 times  
+* GO:0043226: 538 times  
+* GO:0043229: 537 times  
+* GO:0043227: 520 times  
+* GO:0043231: 508 times
+
+KEGG orthologs
+
+* ko:K00430: 16 times  
+* ko:K04733: 8 times  
+* ko:K19674: 7 times  
+* ko:K07905: 7 times  
+* ko:K07904: 7 times  
+* ko:K10395: 6 times  
+* ko:K07964: 6 times  
+* ko:K02366: 6 times  
+* ko:K00799: 6 times  
+* ko:K20929: 5 times
+
+KEGG pathways 
+
+* map01100: 212 times  
+* ko01100: 212 times  
+* map01110: 109 times  
+* ko01110: 109 times  
+* map01130: 46 times  
+* ko01130: 46 times  
+* map05166: 30 times  
+* map03010: 30 times  
+* ko05166: 30 times  
+* ko03010: 30 times
