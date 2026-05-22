@@ -192,51 +192,50 @@ Data will follow the ISO 8601 standard format, and dates will be written as YYYY
 The project will follow the following structure. 
 ```
 ├── data/
-│   ├── meta_data/
-│   ├── raw_data/
-├── results/
+├── code/
+│   ├── 00_templates/
 │   ├── 01_preprocessing/
 │   │   ├── 01_FastQC/
 │   │   ├── 02_Trimmomatic/
 │   │   ├── 03_FastQC_post_trim/
 │   ├── 02_assembly/
 │   │   ├── 01_Flye/
-│   │   ├── 02_BWA/
-│   │   ├── 03_SAMtools/
+│   │   ├── 02_BWA_03_SAMtools/
 │   │   ├── 04_Pilon/
 │   ├── 03_evaluation/
 │   │   ├── 01_Quast/
 │   │   ├── 02_BUSCO/
 │   ├── 04_masking/
-│   │   ├── 01_RepeatMasker/
+│   │   ├── 01_RepeatModeler/
+│   │   ├── 02_RepeatMasker/
 │   ├── 05_annotation/
 │   │   ├── 01_BRAKER3/
 │   │   ├── 02_eggNOGmapper/
 │   ├── 06_DEA/
-│   │   ├── 01_STAR/
-│   │   ├── 01_Hisat2/
+│   │   ├── 01_HISAT2/
 │   │   ├── 02_featureCounts/
 │   │   ├── 03_DESeq2/
-├── code/
+├── result/
 │   ├── 01_preprocessing/
-│   │   ├── 01_FastQC/
-│   │   ├── 02_Trimmomatic/
-│   │   ├── 03_FastQC_post_trim/
+│   │   ├── 01_FastQC_MutliQC/
+│   │   │   ├── 01_Illumina/
+│   │   │   ├── 02_RNAseq/
+│   │   ├── 03__FastQC_MutliQC_post_trimming/
+│   │   │   ├── 01_Illumina/
+│   │   │   ├── 02_RNAseq/
 │   ├── 02_assembly/
 │   │   ├── 01_Flye/
-│   │   ├── 02_BWA/
-│   │   ├── 03_SAMtools/
-│   │   ├── 04_Pilon/
 │   ├── 03_evaluation/
 │   │   ├── 01_Quast/
 │   │   ├── 02_BUSCO/
 │   ├── 04_masking/
-│   │   ├── 01_RepeatMasker/
+│   │   ├── 01_RepeatModeler/
+│   │   ├── 02_RepeatMasker/
 │   ├── 05_annotation/
 │   │   ├── 01_BRAKER3/
 │   │   ├── 02_eggNOGmapper/
 │   ├── 06_DEA/
-│   │   ├── 01_STAR/
+│   │   ├── 01_HISAT2/
 │   │   ├── 02_featureCounts/
 │   │   ├── 03_DESeq2/
 └── logs/
