@@ -13,6 +13,7 @@
 * [05 RNA sequencing](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/05-RNA-sequencing)
 * [06 Annotation](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/06-Annotation)
 * [07 Differential Expression Analysis](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/07-Differential-Expression-Analysis)
+* [Bibliography](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Bibliography)
 
 **Logs**
 * [Daily log](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Log)
