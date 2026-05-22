@@ -13,12 +13,9 @@ The following statistics were produced by BRAKER3:
 * Number of **start codons**: 3,156  
 * Number of **stop codon**s: 3,156
 
-3162 proteins were found by *BRAKER3*. \`Table 1\` in the reference article (Zhou X *et al*., 2023\) showcases a gene density (genes per 100 kb) of 14.39 and a similar density is to be expected for chromosome 3 as well. Considering the length of chromosome 3 (16,823,629 bases) a density of around 18.79% was calculated. 
-
-14.91% with genes. Above with transcripts.
-
 It is seen that a slightly higher number of transcripts compared to genes has been found which could indicate alternative splicing.
 
+2,508 genes were found by *BRAKER3*. \`Table 1\` in the reference article (Zhou X *et al*., 2023\) showcases a gene density (genes per 100 kb) of 14.39 and a similar density is to be expected for chromosome 3 as well. Considering the length of chromosome 3 (16,823,629 bases) a density of around 14.91% was calculated for chromosome 3.
 
 # 2. Functional annotation using eggNOGmapper
 
