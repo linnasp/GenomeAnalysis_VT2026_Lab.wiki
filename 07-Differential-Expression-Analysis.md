@@ -67,9 +67,28 @@ Information about the 10 most relevent genes were provided as seen in Tabel 1 be
 | **g92** | 2.422 | 1.920e-16 | UP |
 | **g1035** | 4.381 | 3.204e-16 | UP |
 
-Using the functional 
+# 1.3. Functional annotation analysis
 
-## 1.3. Heat Map
+Using the functional annotation (using *eggNOGGmapper*), more information about the 10 most relevant genes was gathered and presented in Table 2 below. If a cell in the table below has been left empty, no information was given by the annotations. Information about the COG one letter code were found here: [https://www.sbg.bio.ic.ac.uk/\~phunkee/html/old/COG\_classes.html](https://www.sbg.bio.ic.ac.uk/~phunkee/html/old/COG_classes.html), KEGG orthology and pathway here: [https://www.genome.jp/kegg/kegg2.html](https://www.genome.jp/kegg/kegg2.html), and Gene Ontology and GO annotations here: [https://www.ebi.ac.uk/QuickGO/](https://www.ebi.ac.uk/QuickGO/). 
+
+*Table 2. Information given by the functional annotation for the 10 most relevant genes for response to heat shock.*
+
+| Gene | Protein | COG one letter code descriptions  | GO terms | KEGG pathway and orthology | Function | Regulation |
+| ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+| g426 |  |  |  |  |  | UP |
+| g235 | Cell Division Cycle Protein 48  | Posttranslational modification, protein turnover, chaperones |  | Protein processing in endoplasmic reticulum  | Protein quality control | UP |
+| g413 |  |  |  |  |  | UP |
+| g1774 | YGGT family | Function unknown |  |  |  | UP |
+| g921 | Nucleobase-ascorbate transporter	  | Nucleotide transport and metabolism | Plasma membrane |  | Transport protein in the cell membrane | DOWN |
+| g1773 | YGGT family | Function unknown | Cellular component, Obsolete plastid part |  |  | UP |
+| g283 | Myb family transcription factor | Transcription |  |  | Regulation of cellcycle | DOWN |
+| g1241 |  |  |  |  |  | UP |
+| g92 | Vasohibin | Function unknown |  |  |  | UP |
+| g1035 | Heat shock protein 70 family (HSP70) | Posttranslational modification, protein turnover, chaperones | Protein transport, Response to temperature stimulus, Chloroplast  | Spliceosome, MAPK signaling pathway, Protein processing in endoplasmic reticulum  |  | UP |
+
+
+
+## 1.4. Heat Map
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9d8ef216-f51b-43cb-bf7a-161490266cd1" width="60%" />
