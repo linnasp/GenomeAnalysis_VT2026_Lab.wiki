@@ -82,7 +82,9 @@ A heat map is another way to visualize differential expression. The heat map in 
 
 # 1.4. Functional annotation analysis
 
-Using the functional annotation (using *eggNOGGmapper*), more information about the 10 most relevant genes was gathered and presented in Table 2 below. If a cell in the table below has been left empty, no information was given by the annotations. Information about the COG one letter code were found here: [https://www.sbg.bio.ic.ac.uk/\~phunkee/html/old/COG\_classes.html](https://www.sbg.bio.ic.ac.uk/~phunkee/html/old/COG_classes.html), KEGG orthology and pathway here: [https://www.genome.jp/kegg/kegg2.html](https://www.genome.jp/kegg/kegg2.html), and Gene Ontology and GO annotations here: [https://www.ebi.ac.uk/QuickGO/](https://www.ebi.ac.uk/QuickGO/). 
+Using the functional annotation (using *eggNOGGmapper*), more information about the 10 most relevant genes was gathered and presented in Table 2 below. If a cell in the table below has been left empty, no information was given by the annotations. A possible reason why no results were found could be that the stress-response genes are not yet characterised.
+
+Information about the COG one letter code were found here: [https://www.sbg.bio.ic.ac.uk/\~phunkee/html/old/COG\_classes.html](https://www.sbg.bio.ic.ac.uk/~phunkee/html/old/COG_classes.html), KEGG orthology and pathway here: [https://www.genome.jp/kegg/kegg2.html](https://www.genome.jp/kegg/kegg2.html), and Gene Ontology and GO annotations here: [https://www.ebi.ac.uk/QuickGO/](https://www.ebi.ac.uk/QuickGO/). 
 
 *Table 2. Information given by the functional annotation for the 10 most relevant genes for response to heat shock.*
 
