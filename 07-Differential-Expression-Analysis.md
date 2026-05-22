@@ -67,7 +67,20 @@ Information about the 10 most relevent genes were provided as seen in Tabel 1 be
 | **g92** | 2.422 | 1.920e-16 | UP |
 | **g1035** | 4.381 | 3.204e-16 | UP |
 
-# 1.3. Functional annotation analysis
+
+## 1.3. Heat Map
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9d8ef216-f51b-43cb-bf7a-161490266cd1" width="60%" />
+</p>
+
+<p align="center">
+  <em><strong>Figure 4.</strong> Heat Map showcasing the conducted differential expression analysis. </em>
+</p>
+
+A heat map is another way to visualize differential expression. The heat map in Figure 4 shows the 30 most variable genes. The figure shows a clear contrast in expression profiles between control and heat treated samples.
+
+# 1.4. Functional annotation analysis
 
 Using the functional annotation (using *eggNOGGmapper*), more information about the 10 most relevant genes was gathered and presented in Table 2 below. If a cell in the table below has been left empty, no information was given by the annotations. Information about the COG one letter code were found here: [https://www.sbg.bio.ic.ac.uk/\~phunkee/html/old/COG\_classes.html](https://www.sbg.bio.ic.ac.uk/~phunkee/html/old/COG_classes.html), KEGG orthology and pathway here: [https://www.genome.jp/kegg/kegg2.html](https://www.genome.jp/kegg/kegg2.html), and Gene Ontology and GO annotations here: [https://www.ebi.ac.uk/QuickGO/](https://www.ebi.ac.uk/QuickGO/). 
 
@@ -88,14 +101,6 @@ Using the functional annotation (using *eggNOGGmapper*), more information about 
 
 
 
-## 1.4. Heat Map
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/9d8ef216-f51b-43cb-bf7a-161490266cd1" width="60%" />
-</p>
-
-<p align="center">
-  <em><strong>Figure 4.</strong> Heat Map showcasing the conducted differential expression analysis. </em>
-</p>
 
 
