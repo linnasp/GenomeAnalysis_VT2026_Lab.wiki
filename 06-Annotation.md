@@ -32,3 +32,5 @@ Statistical results from *eggNOGmapper* is seen in Table 1 below.
 | **Transcripts with Functional Hits** | 1,957 | 61.9% |
 | **Transcripts with Descriptions** | 1,812 | 57.3% |
 | **Transcripts with GO Terms** | 791 | 25.0% |
+
+*eggNOGGmapper* was able to annotate 61.9% of the chromosome. The function of the rest remains unknown. 
