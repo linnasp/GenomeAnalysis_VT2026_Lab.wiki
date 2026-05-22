@@ -78,7 +78,7 @@ Information about the 10 most relevent genes were provided as seen in Tabel 1 be
   <em><strong>Figure 4.</strong> Heat Map showcasing the conducted differential expression analysis. </em>
 </p>
 
-A heat map is another way to visualize differential expression. The heat map in Figure 4 shows the 30 most variable genes. The figure shows a clear contrast in expression profiles between control and heat treated samples. 
+A heat map is another way to visualize differential expression. The heat map in Figure 4 shows the 30 most variable genes. The figure shows a clear contrast in expression profiles between control and heat treated samples. It is seen that `Control_1` differs slightly from `Control_2` and `Control_3` which can be correlated to the differences also seen in the PCA plot. Therefore, when interpreting differences in regulation it could be logical to focus on `Control_2` and `Control_3`.
 
 # 1.4. Functional annotation analysis
 
@@ -99,8 +99,6 @@ Using the functional annotation (using *eggNOGGmapper*), more information about 
 | g92 | Vasohibin | Function unknown |  |  |  | UP |
 | g1035 | Heat shock protein 70 family (HSP70) | Posttranslational modification, protein turnover, chaperones | Protein transport, Response to temperature stimulus, Chloroplast  | Spliceosome, MAPK signaling pathway, Protein processing in endoplasmic reticulum  |  | UP |
 
+In general, from the table above, it is possible to observe that genes that are upregulated are connected to protein quality control, protein processing, and heat shock proteins for example located in the endoplasmic reticulum. YGGT family proteins whose functions are unknown, are also upregulated. 
 
-
-
-
-
+Genes that are downregulated, on the other hand, can be connected to transport proteins in cell membranes and regulate cell cycle. This could imply that during heat shock, the moss focuses less on growing, cell division, and transporting things in and out of the cell suppressing non-essential mechanisms of the cells.
