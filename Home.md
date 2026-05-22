@@ -9,6 +9,6 @@ This project will follow, and partly recreate, the paper "Chromosome-level genom
 In the bar to the right, the project plan can be found.
 
 ## Bibliography
-Can be found in the menue to the right or [here](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Bibliography).
+Can be found in the menu to the right or [here](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Bibliography).
 
 
