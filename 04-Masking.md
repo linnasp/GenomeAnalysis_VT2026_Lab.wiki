@@ -15,3 +15,5 @@ The following statistics were produced by *RepeatMasker:*
 * **Bases masked**: 560,373 bp (21.12 %)
 
 Around 21% of the bases were masked. From the article, it was estimated that 34.74% of the genome consisted of repeats. It is possible that the software did not find all the repeated elements or that chromosome 3 simply contains a lower amount of them. 
+
+7.13% of the sequence were classified as retroelements, 7.13% as LTR elements, 0.78% as DNA transposons while 12.29% were unclassified and 20.19% total interspersed repeats        
