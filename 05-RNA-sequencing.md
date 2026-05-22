@@ -21,4 +21,26 @@ Annotation was then conducted as described in [Annotation](https://github.com/li
 # 3. Read quantification using featureCount
 The output of *featureCounts* is a count matrix that displays the exact number of raw RNA-Seq reads mapped to each gene across all samples, allowing observations of gene activity and the essential data to later conduct a differential expression analysis (DEA).
 
+Statistical output from *featureCount*:
+* **Control 1**  
+  * Assigned: 1806089	reads   
+  * Unassigned\_Unmapped: 19189535	  
+* **Control 2**  
+  * Assigned: 1617347	reads   
+  * Unassigned\_Unmapped: 19693987 reads   
+* **Control 3**  
+  * Assigned: 1697252	reads   
+  * Unassigned\_Unmapped: 20491819 reads   
+* **Heat 1**  
+  * Assigned: 1667745	reads   
+  * Unassigned\_Unmapped: 19861364 reads   
+* **Heat 2**  
+  * Assigned: 1618176	reads   
+  * Unassigned\_Unmapped: 19330007 reads   
+* **Heat 3**  
+  * Assigned: 1796268	reads   
+  * Unassigned\_Unmapped: 19730856 reads 
+
+The relatively low assigned reads are due to the fact the chromosome 3 is only one part of the entire genome.
+
 
