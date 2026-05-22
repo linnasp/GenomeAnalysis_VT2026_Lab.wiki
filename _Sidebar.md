@@ -12,7 +12,7 @@
 * [04 Masking](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/04-Masking)
 * [05 RNA sequencing](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/05-RNA-sequencing)
 * [06 Annotation](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/06-Annotation)
-* [07 Differential Expression](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/07-Differential-Expression)
+* [07 Differential Expression Analysis](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/07-Differential-Expression-Analysis)
 
 **Logs**
 * [Daily log](https://github.com/linnasp/GenomeAnalysis_VT2026_Lab/wiki/Log)
