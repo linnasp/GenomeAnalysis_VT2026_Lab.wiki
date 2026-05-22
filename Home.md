@@ -8,6 +8,6 @@ This project will follow, and partly recreate, the paper "Chromosome-level genom
 
 In the bar to the right, the project plan, complete description of the work done during the genome assemblt, bibliography, and daily log can be found.
 
-# Short description of project
+## Short description of project
 
 In this project, a de novo genome assembly was constructed from preprocessed short and long DNA reads, evaluated and masked for repeats. This genome was then annotated in order to predict gene functions of genes, provided by a differential expression analysis, significantly regulated under heat shock.
