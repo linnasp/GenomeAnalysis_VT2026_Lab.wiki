@@ -20,3 +20,5 @@ Annotation was then conducted as described in [Annotation](https://github.com/li
 
 # 3. Read quantification using featureCount
 The output of *featureCounts* is a count matrix that displays the exact number of raw RNA-Seq reads mapped to each gene across all samples, allowing observations of gene activity and the essential data to later conduct a differential expression analysis (DEA).
+
+
